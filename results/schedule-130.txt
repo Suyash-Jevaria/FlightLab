@@ -1,0 +1,2 @@
+PASS 5000 pressure samples, missing counters, 2x availability, gap recovery, stall trigger
+PASS 10000 jittered frame pairs, 19334 ordered intermediate slots, gap and late-frame bypass\n

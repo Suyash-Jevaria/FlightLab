@@ -1,0 +1,20 @@
+D3D11 device on Offline WARP
+WARNING: This is not the GTX 1660. Use --list to check display ownership.
+75% shift 4 plume 1.284 (59) edge 16.932 (6685) HUD 0.000
+75% shift 8 plume 3.631 (137) edge 19.060 (7323) HUD 0.000
+75% shift 12 plume 6.542 (36) edge 18.003 (6758) HUD 0.000
+75% shift 16 plume 2.289 (36) edge 18.955 (7700) HUD 0.000
+75% shift 3 plume 0.408 (0) edge 1.076 (28) HUD 0.000
+75% shift 7 plume 1.435 (0) edge 9.097 (3289) HUD 0.000
+75% shift 11 plume 3.436 (2) edge 9.640 (3456) HUD 0.000
+75% shift 15 plume 1.748 (10) edge 9.373 (3781) HUD 0.000
+100% shift 4 plume 1.423 (0) edge 0.740 (102) HUD 0.000
+100% shift 8 plume 3.325 (0) edge 2.684 (641) HUD 0.000
+Wrote build/motion-mid.png
+Wrote build/motion-ideal.png
+100% shift 12 plume 6.375 (4) edge 3.774 (570) HUD 0.000
+100% shift 16 plume 1.886 (0) edge 0.922 (129) HUD 0.000
+100% shift 3 plume 0.392 (0) edge 0.612 (25) HUD 0.000
+100% shift 7 plume 1.606 (9) edge 1.367 (156) HUD 0.000
+100% shift 11 plume 3.711 (40) edge 6.373 (1928) HUD 0.000
+100% shift 15 plume 1.698 (8) edge 10.106 (3965) HUD 0.000

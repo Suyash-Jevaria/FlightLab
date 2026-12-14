@@ -1,0 +1,8 @@
+D3D11 device on Offline WARP
+WARNING: This is not the GTX 1660. Use --list to check display ownership.
+Wrote build/detail/frame.png
+Wrote build/detail/ideal.png
+Texture MAE 9.3207  detail 80.89%  gradient error 12.2337  large errors 1.1015%
+Edges MAE 2.3095  detail 107.85%  gradient error 3.4717  large errors 0.0069%
+Sky MAE 0.1702  detail 99.92%  gradient error 0.2699  large errors 0.0000%
+PASS original frame, static scene and stationary overlay fidelity

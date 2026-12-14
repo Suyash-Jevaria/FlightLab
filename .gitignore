@@ -1,0 +1,27 @@
+# Builds, debug files and local tests
+/build*/
+/out/
+/dist/
+/test-results/
+/.vs/
+/.vscode/
+*.user
+*.suo
+*.exe
+*.dll
+*.zip
+*.res
+*.obj
+*.o
+*.ilk
+*.pdb
+*.log
+*.dmp
+*_a.png
+*_b.png
+*_mid.png
+Thumbs.db
+Desktop.ini
+/results/base*.txt
+/results/first.txt
+/FlightLab.exe

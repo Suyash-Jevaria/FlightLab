@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.ico binary
+*.png binary
+/LICENSE -text
+/docs/LLVM-LICENSE.txt -text
